@@ -1,0 +1,760 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BDN Investments CC | Luxury Natural Resources & Global Trade</title>
+    
+    <!-- Meta tags for SEO -->
+    <meta name="description" content="BDN Investments CC delivers premium semi-precious gemstones, luxury marble, natural stone, and heavy machinery parts, connecting Namibia to global markets.">
+    <meta name="keywords" content="BDN Investments, Gemstones, Tourmaline, Aquamarine, Marble, Tractor Parts, Namibia Export, Global Trade">
+    
+    <!-- CSS Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+</head>
+<body>
+
+    <!-- Custom Cursor -->
+    <div class="custom-cursor" id="custom-cursor"></div>
+    <div class="custom-cursor-dot" id="custom-cursor-dot"></div>
+
+    <!-- Dynamic Particle Starfield Background -->
+    <canvas id="bg-canvas"></canvas>
+
+    <!-- Floating WhatsApp Button -->
+    <!-- <a href="https://wa.me/264813215113" target="_blank" class="whatsapp-float hover-target" id="whatsapp-btn" aria-label="Contact us on WhatsApp">
+        <i class="fa-brands fa-whatsapp"></i>
+    </a> -->
+    <a href="https://wa.me/264813215113?text=Hello%20BDN%20Investments%20CC,%0A%0AI%20am%20interested%20in%20your%20international%20trading%20services,%20including%20semi-precious%20stones,%20marble,%20and%20tractor%20spare%20parts.%20Please%20share%20more%20information.%0A%0AThank%20you."
+   target="_blank"
+   class="whatsapp-float hover-target"
+   id="whatsapp-btn"
+   aria-label="Contact us on WhatsApp">
+    <i class="fa-brands fa-whatsapp"></i>
+</a>
+
+    <!-- ==========================================================================
+       CINEMATIC VAULT INTRO OVERLAY
+       ========================================================================== -->
+    <div class="vault-overlay" id="vault-overlay">
+        <div class="vault-flash-glow" id="vault-glow"></div>
+        
+        <!-- Scene 1: Atmospheric Opening Text -->
+        <div class="intro-text-container" id="intro-container">
+            <h2 class="intro-text" id="intro-text-1">BDN INVESTMENTS CC</h2>
+            <!-- <h2 class="intro-text" id="intro-text-1">Some treasures are worth protecting...</h2> -->
+            <button class="btn-enter-vault hover-target" id="btn-enter">Unlock Vault</button>
+        </div>
+
+        <!-- Scene 2: Detailed SVG Vault Door -->
+        <div class="vault-door-container" id="vault-door-wrap">
+            <svg class="vault-svg" viewBox="0 0 500 500" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <!-- Vault Background Steel Plate -->
+                <circle cx="250" cy="250" r="230" fill="#1C1C1C" stroke="#D4AF37" stroke-width="4" />
+                <circle cx="250" cy="250" r="215" fill="#151515" stroke="#333333" stroke-width="2" />
+                
+                <!-- External Gear Ring teeth (drawn with dashed path representing teeth) -->
+                <circle cx="250" cy="250" r="185" fill="none" stroke="#D4AF37" stroke-width="8" stroke-dasharray="15 15" />
+                
+                <!-- Locking Pins (6 pins that slide outwards/inwards) -->
+                <g id="vault-pins">
+                    <!-- Top Pin -->
+                    <rect id="pin-1" x="240" y="20" width="20" height="70" rx="4" fill="url(#goldGradient)" stroke="#8A6D1C" stroke-width="1.5" />
+                    <!-- Right Top Pin -->
+                    <rect id="pin-2" x="410" y="120" width="20" height="70" rx="4" fill="url(#goldGradient)" stroke="#8A6D1C" stroke-width="1.5" transform="rotate(60, 420, 155)" />
+                    <!-- Right Bottom Pin -->
+                    <rect id="pin-3" x="410" y="310" width="20" height="70" rx="4" fill="url(#goldGradient)" stroke="#8A6D1C" stroke-width="1.5" transform="rotate(120, 420, 345)" />
+                    <!-- Bottom Pin -->
+                    <rect id="pin-4" x="240" y="410" width="20" height="70" rx="4" fill="url(#goldGradient)" stroke="#8A6D1C" stroke-width="1.5" />
+                    <!-- Left Bottom Pin -->
+                    <rect id="pin-5" x="70" y="310" width="20" height="70" rx="4" fill="url(#goldGradient)" stroke="#8A6D1C" stroke-width="1.5" transform="rotate(240, 80, 345)" />
+                    <!-- Left Top Pin -->
+                    <rect id="pin-6" x="70" y="120" width="20" height="70" rx="4" fill="url(#goldGradient)" stroke="#8A6D1C" stroke-width="1.5" transform="rotate(300, 80, 155)" />
+                </g>
+
+                <!-- Heavy Inner Vault Door Rim -->
+                <circle cx="250" cy="250" r="160" fill="#202020" stroke="#444444" stroke-width="6" />
+                
+                <!-- Mechanical Combination Dial (Rotates) -->
+                <g id="vault-wheel">
+                    <circle cx="250" cy="250" r="100" fill="#181818" stroke="#D4AF37" stroke-width="4" />
+                    <!-- Increments lines on combination dial -->
+                    <circle cx="250" cy="250" r="90" fill="none" stroke="#D4AF37" stroke-width="1.5" stroke-dasharray="2 12" />
+                    <!-- Dial Spokes (Gold wheel structure) -->
+                    <line x1="250" y1="150" x2="250" y2="350" stroke="#D4AF37" stroke-width="6" />
+                    <line x1="150" y1="250" x2="350" y2="250" stroke="#D4AF37" stroke-width="6" />
+                    <circle cx="250" cy="250" r="30" fill="#111111" stroke="#D4AF37" stroke-width="3" />
+                    <!-- Red Indicator dot -->
+                    <circle cx="250" cy="180" r="5" fill="#FF3B30" />
+                </g>
+
+                <!-- Core Lock Cap -->
+                <circle cx="250" cy="250" r="15" fill="#D4AF37" />
+
+                <!-- Definition Gradients -->
+                <defs>
+                    <linearGradient id="goldGradient" x1="0" y1="0" x2="1" y2="1">
+                        <stop offset="0%" stop-color="#D4AF37" />
+                        <stop offset="50%" stop-color="#FFF3A8" />
+                        <stop offset="100%" stop-color="#AA831A" />
+                    </linearGradient>
+                </defs>
+            </svg>
+        </div>
+
+        <!-- Scene 3: Image Montage Overlay -->
+        <div class="montage-container" id="montage-wrap">
+            <img class="montage-image" id="montage-img-1" src="assets/desert.jpg" alt="Namibian Desert">
+            <img class="montage-image" id="montage-img-2" src="assets/gemstones.jpg" alt="Luxury Gemstones">
+            <img class="montage-image" id="montage-img-3" src="assets/marble.jpg" alt="Marble Quarry">
+            <img class="montage-image" id="montage-img-4" src="assets/logistics.jpg" alt="Logistics Shipping">
+        </div>
+
+        <!-- Scene 4: Corporate Reveal -->
+        <div class="logo-reveal-container" id="reveal-container">
+            <h1 class="logo-reveal-title">BDN INVESTMENTS CC</h1>
+            <h1 class="logo-reveal-title">Welcomes You</h1>
+            <p class="logo-reveal-tagline">Connecting Africa to Global Markets</p>
+        </div>
+    </div>
+
+
+    <!-- ==========================================================================
+       MAIN HOMEPAGE CONTENT
+       ========================================================================== -->
+    <div id="smooth-wrapper">
+        <div id="smooth-content">
+
+            <!-- Navbar -->
+            <header class="navbar" id="navbar">
+                <a href="#" class="nav-logo hover-target">BDN <span>INVESTMENTS</span></a>
+                <ul class="nav-links">
+                    <li><a href="#" class="hover-target">Home</a></li>
+                    <li><a href="#about" class="hover-target">About Us</a></li>
+                    <li><a href="#business" class="hover-target">Our Business</a></li>
+                    <li><a href="#products" class="hover-target">Products</a></li>
+                    <li><a href="#timeline" class="hover-target">Timeline</a></li>
+                    <li><a href="#contact" class="hover-target">Contact</a></li>
+                </ul>
+                <div class="mobile-menu-btn hover-target" id="mobile-menu-toggle">
+                    <i class="fa-solid fa-bars"></i>
+                </div>
+            </header>
+
+            <!-- Hero Section -->
+            <section class="hero" id="home">
+                <div class="hero-slideshow">
+                    <img class="hero-slide active" src="assets/desert.jpg" alt="Namibian Desert Sunrise">
+                    <img class="hero-slide" src="assets/gemstones.jpg" alt="Luxury Gemstones Extraction">
+                    <img class="hero-slide" src="assets/marble.jpg" alt="Premium Marble Slabs">
+                    <img class="hero-slide" src="assets/logistics.jpg" alt="International Logistics Terminal">
+                </div>
+                <div class="hero-overlay"></div>
+                <div class="hero-content">
+                    <span class="hero-tagline">Where Nature Meets Global Opportunity</span>
+                    <h1 class="hero-title">Premium Natural Resources.<br>Trusted Worldwide.</h1>
+                    <p class="hero-subtitle">
+                        BDN Investments CC delivers high-quality semi-precious gemstones, natural stone products, and international trading solutions with a commitment to quality, integrity, and sustainable partnerships.
+                    </p>
+                    <div class="hero-btns">
+                        <a href="#products" class="btn-premium btn-premium-gold hover-target">Explore Products</a>
+                        <a href="#contact" class="btn-premium btn-premium-outline hover-target">Contact Us</a>
+                    </div>
+                </div>
+            </section>
+
+            <!-- About Us Section -->
+            <section class="section-padding" id="about">
+                <div class="section-header">
+                    <span class="section-subtitle">Established in Namibia</span>
+                    <h2 class="section-title">Our Story</h2>
+                </div>
+                <div class="about-grid">
+                    <div class="about-text">
+                        <h3>Unlocking Africa's Natural Wealth</h3>
+                        <p>
+                            BDN Investments CC is a premier trading and investment company based in the heart of Namibia. With years of logistics and geological trade expertise, we bridge local mineral reserves with demanding global industries.
+                        </p>
+                        <p>
+                            We manage high-value export pathways from initial sourcing, grading, and testing, through to container packaging, shipping, and clearing. Our core philosophy is built upon sustainable mining partnerships and environmental accountability.
+                        </p>
+                        <div class="about-features">
+                            <div class="about-feature-item">
+                                <i class="fa-solid fa-shield-halved"></i>
+                                <span>Ethical Sourcing</span>
+                            </div>
+                            <div class="about-feature-item">
+                                <i class="fa-solid fa-globe"></i>
+                                <span>Global Supplier Network</span>
+                            </div>
+                            <div class="about-feature-item">
+                                <i class="fa-solid fa-medal"></i>
+                                <span>Quality Assurance</span>
+                            </div>
+                            <div class="about-feature-item">
+                                <i class="fa-solid fa-ship"></i>
+                                <span>Reliable Logistics</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Globe Canvas Container -->
+                    <div class="globe-container glass-card" id="globe-section">
+                        <div class="globe-canvas-wrapper" id="globe-canvas-wrap"></div>
+                        <div class="globe-tooltip" id="globe-tooltip">
+                            <h4 id="globe-country-name">Country</h4>
+                            <p id="globe-country-desc">Trade activity details</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Our Business Section -->
+            <section class="section-padding" id="business" style="background-color: var(--bg-darker);">
+                <div class="section-header">
+                    <span class="section-subtitle">Diverse Portfolios</span>
+                    <h2 class="section-title">Our Portfolios</h2>
+                </div>
+                <div class="business-grid">
+                    
+                    <!-- Gemstones Card -->
+                    <div class="business-card glass-card" id="gemstones-card">
+                        <div class="business-image-wrapper">
+                            <img src="assets/gemstones.jpg" alt="Semi-Precious Gemstones" class="business-img">
+                            <!-- Canvas wrapper for Three.js 3D Gemstone -->
+                            <div class="gemstone-canvas-wrapper" id="gemstone-3d-wrap"></div>
+                        </div>
+                        <div class="business-body">
+                            <h3>Semi-Precious Gemstones <i class="fa-solid fa-gem" style="color: var(--accent-gold);"></i></h3>
+                            <button class="btn-3d-toggle hover-target" id="toggle-3d-gem">View 3D Model</button>
+                            <p>
+                                Namibia yields some of the world's most spectacular minerals. We source, grade, cut, and export premium-grade raw and polished crystals.
+                            </p>
+                            <div class="tractor-specs">
+                                <span class="spec-tag">Tourmaline</span>
+                                <span class="spec-tag">Aquamarine</span>
+                                <span class="spec-tag">Topaz</span>
+                                <span class="spec-tag">Amethyst</span>
+                                <span class="spec-tag">Garnet</span>
+                                <span class="spec-tag">Quartz</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Marble & Stone Card -->
+                    <div class="business-card glass-card">
+                        <div class="business-image-wrapper">
+                            <img src="assets/marble.jpg" alt="Marble & Natural Stone" class="business-img">
+                        </div>
+                        <div class="business-body">
+                            <h3>Marble & Natural Stone <i class="fa-solid fa-mountain" style="color: var(--accent-gold);"></i></h3>
+                            <p>
+                                Luxury blocks and polished slabs of high-compressive strength stone. Extracted directly from Namibian quarries for global commercial developments.
+                            </p>
+                            <div class="tractor-specs">
+                                <span class="spec-tag">White Marble</span>
+                                <span class="spec-tag">Black Marble</span>
+                                <span class="spec-tag">Green Marble</span>
+                                <span class="spec-tag">Granite</span>
+                                <span class="spec-tag">Quartzite</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Tractor Parts Card -->
+                    <div class="business-card glass-card">
+                        <div class="business-image-wrapper">
+                            <img src="assets/tractor.jpg" alt="Tractor Spare Parts" class="business-img">
+                        </div>
+                        <div class="business-body">
+                            <h3>Tractor Spare Parts <i class="fa-solid fa-gears" style="color: var(--accent-gold);"></i></h3>
+                            <p>
+                                Supply and logistics of highly compatible engine, transmission, steering, and clutch components for heavy agricultural brands.
+                            </p>
+                            <div class="tractor-specs">
+                                <span class="spec-tag">Massey Ferguson</span>
+                                <span class="spec-tag">John Deere</span>
+                                <span class="spec-tag">Mahindra</span>
+                                <span class="spec-tag">New Holland</span>
+                                <span class="spec-tag">Kubota</span>
+                                <span class="spec-tag">Kubota</span>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </section>
+
+            <!-- Product Showcase Section -->
+            <section class="section-padding" id="products">
+                <div class="section-header">
+                    <span class="section-subtitle">Premium Portfolio</span>
+                    <h2 class="section-title">Product Showcase</h2>
+                </div>
+                
+                <!-- Filter buttons -->
+                <div class="gallery-filters">
+                    <button class="filter-btn active hover-target" data-filter="all">All Items</button>
+                    <button class="filter-btn hover-target" data-filter="gemstones">Gemstones</button>
+                    <button class="filter-btn hover-target" data-filter="marble">Marble & Stone</button>
+                    <button class="filter-btn hover-target" data-filter="tractor">Tractor Parts</button>
+                </div>
+
+                <!-- Product Grid -->
+                <div class="gallery-grid" id="gallery-grid">
+                    
+                    <!-- Gemstone Item 1 -->
+                    <div class="gallery-item show" data-category="gemstones">
+                        <div class="gallery-card glass-card hover-target" data-tilt>
+                            <div class="gallery-card-inner">
+                                <div class="gallery-img-wrapper">
+                                    <img src="assets/gemstones.jpg" alt="Aquamarine" class="gallery-img">
+                                </div>
+                                <div class="gallery-card-overlay">
+                                    <span class="gallery-category">Gemstones</span>
+                                    <h4 class="gallery-item-title">Namibian Aquamarine</h4>
+                                    <div class="gallery-desc">
+                                        Premium crystals of deep sea-blue hues, expertly graded and ready for high-end jewelry custom houses.
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Gemstone Item 2 -->
+                    <div class="gallery-item show" data-category="gemstones">
+                        <div class="gallery-card glass-card hover-target" data-tilt>
+                            <div class="gallery-card-inner">
+                                <div class="gallery-img-wrapper">
+                                    <img src="assets/gemstones.jpg" alt="Tourmaline" class="gallery-img" style="filter: hue-rotate(120deg);">
+                                </div>
+                                <div class="gallery-card-overlay">
+                                    <span class="gallery-category">Gemstones</span>
+                                    <h4 class="gallery-item-title">Green Tourmaline</h4>
+                                    <div class="gallery-desc">
+                                        High-refraction crystals sourced from the Erongo region, showing exceptional clarity and luxury emerald tones.
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Marble Item 1 -->
+                    <div class="gallery-item show" data-category="marble">
+                        <div class="gallery-card glass-card hover-target" data-tilt>
+                            <div class="gallery-card-inner">
+                                <div class="gallery-img-wrapper">
+                                    <img src="assets/marble.jpg" alt="White Marble" class="gallery-img">
+                                </div>
+                                <div class="gallery-card-overlay">
+                                    <span class="gallery-category">Marble & Stone</span>
+                                    <h4 class="gallery-item-title">Bianco Namibian Marble</h4>
+                                    <div class="gallery-desc">
+                                        Famous white marble containing fine quartz lines, highly sought-after for luxury hotels and residential floorings.
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Marble Item 2 -->
+                    <div class="gallery-item show" data-category="marble">
+                        <div class="gallery-card glass-card hover-target" data-tilt>
+                            <div class="gallery-card-inner">
+                                <div class="gallery-img-wrapper">
+                                    <img src="assets/marble.jpg" alt="Black Marble" class="gallery-img" style="filter: brightness(0.4) contrast(1.3);">
+                                </div>
+                                <div class="gallery-card-overlay">
+                                    <span class="gallery-category">Marble & Stone</span>
+                                    <h4 class="gallery-item-title">Nero Karibib Marble</h4>
+                                    <div class="gallery-desc">
+                                        Deep black marble with striking white veins, delivering a bold, cinematic architectural statement.
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Tractor Part Item 1 -->
+                    <div class="gallery-item show" data-category="tractor">
+                        <div class="gallery-card glass-card hover-target" data-tilt>
+                            <div class="gallery-card-inner">
+                                <div class="gallery-img-wrapper">
+                                    <img src="assets/tractor.jpg" alt="Engine Components" class="gallery-img">
+                                </div>
+                                <div class="gallery-card-overlay">
+                                    <span class="gallery-category">Tractor Parts</span>
+                                    <h4 class="gallery-item-title">Engine Pistons & Valves</h4>
+                                    <div class="gallery-desc">
+                                        High-durability combustion components engineered for heavy utility brands like Massey Ferguson.
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Tractor Part Item 2 -->
+                    <div class="gallery-item show" data-category="tractor">
+                        <div class="gallery-card glass-card hover-target" data-tilt>
+                            <div class="gallery-card-inner">
+                                <div class="gallery-img-wrapper">
+                                    <img src="assets/tractor.jpg" alt="Hydraulic Pumps" class="gallery-img" style="filter: hue-rotate(60deg);">
+                                </div>
+                                <div class="gallery-card-overlay">
+                                    <span class="gallery-category">Tractor Parts</span>
+                                    <h4 class="gallery-item-title">Hydraulic Pump Assembly</h4>
+                                    <div class="gallery-desc">
+                                        High-pressure hydraulic steering components compatible with major heavy agricultural tractor systems.
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </section>
+
+            <!-- Stats section -->
+            <section class="section-padding stats-section">
+                <div class="stats-grid">
+                    <div class="stat-item">
+                        <div class="stat-num" data-count="15">0</div><span class="stat-num" style="font-size: 4rem; color: var(--accent-gold);">+</span>
+                        <div class="stat-label">Years of Experience</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-num" data-count="30">0</div><span class="stat-num" style="font-size: 4rem; color: var(--accent-gold);">+</span>
+                        <div class="stat-label">Countries Served</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-num" data-count="1000">0</div><span class="stat-num" style="font-size: 4rem; color: var(--accent-gold);">+</span>
+                        <div class="stat-label">Shipments Completed</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-num" data-count="500">0</div><span class="stat-num" style="font-size: 4rem; color: var(--accent-gold);">+</span>
+                        <div class="stat-label">Global Clients</div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Company Timeline Section -->
+            <section class="section-padding" id="timeline">
+                <div class="section-header">
+                    <span class="section-subtitle">Milestones</span>
+                    <h2 class="section-title">Our Timeline</h2>
+                </div>
+                <div class="timeline-container">
+                    
+                    <!-- Milestone 1 -->
+                    <div class="timeline-block timeline-left">
+                        <div class="timeline-dot"></div>
+                        <span class="timeline-date">2011</span>
+                        <div class="timeline-card glass-card">
+                            <h3>Founding in Windhoek</h3>
+                            <p>BDN Investments CC established, focusing on sourcing raw minerals and crystalline rough gemstones in Namibia.</p>
+                        </div>
+                    </div>
+
+                    <!-- Milestone 2 -->
+                    <div class="timeline-block timeline-right">
+                        <div class="timeline-dot"></div>
+                        <span class="timeline-date">2015</span>
+                        <div class="timeline-card glass-card">
+                            <h3>Marble Quarry Sourcing</h3>
+                            <p>Expanded trading infrastructure to cover high-volume extraction blocks of white and green marble stones.</p>
+                        </div>
+                    </div>
+
+                    <!-- Milestone 3 -->
+                    <div class="timeline-block timeline-left">
+                        <div class="timeline-dot"></div>
+                        <span class="timeline-date">2019</span>
+                        <div class="timeline-card glass-card">
+                            <h3>Agricultural Trade Integration</h3>
+                            <p>Introduced heavy-machinery supply pipelines, dealing with premium tractor spare parts across African hubs.</p>
+                        </div>
+                    </div>
+
+                    <!-- Milestone 4 -->
+                    <div class="timeline-block timeline-right">
+                        <div class="timeline-dot"></div>
+                        <span class="timeline-date">2024</span>
+                        <div class="timeline-card glass-card">
+                            <h3>Global Scale Expansion</h3>
+                            <p>Opened direct logistics channels to Europe, Dubai (UAE), China, and India, catering to international luxury sectors.</p>
+                        </div>
+                    </div>
+
+                </div>
+            </section>
+
+            <!-- Testimonials Section -->
+            <section class="section-padding" style="background-color: var(--bg-darker);">
+                <div class="section-header">
+                    <span class="section-subtitle">Endorsements</span>
+                    <h2 class="section-title">Client Testimonials</h2>
+                </div>
+                <div class="testimonials-wrapper">
+                    <div class="testimonials-track" id="testimonials-track">
+                        
+                        <!-- Testimonial 1 -->
+                        <div class="testimonial-card glass-card">
+                            <div class="testimonial-quote">
+                                "The grading consistency of BDN Investments CC is world-class. Our gem-cutting studio in Germany relies heavily on their rough Aquamarine imports. Truly professional logistics and clear communications."
+                            </div>
+                            <div class="testimonial-client">
+                                <div class="client-info">
+                                    <h4>Dr. Marcus Weber</h4>
+                                    <p>Director, Weber Fine Gems GmbH (Germany)</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Testimonial 2 -->
+                        <div class="testimonial-card glass-card">
+                            <div class="testimonial-quote">
+                                "We sourced Nero Karibib blocks for our luxury apartments project in Dubai. The compressive quality and aesthetic finish of the stone exceeded architectural expectations. Highly recommended."
+                            </div>
+                            <div class="testimonial-client">
+                                <div class="client-info">
+                                    <h4>Rajesh Mehta</h4>
+                                    <p>Procurement VP, Al-Jamil Properties (UAE)</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Testimonial 3 -->
+                        <div class="testimonial-card glass-card">
+                            <div class="testimonial-quote">
+                                "Managing heavy farm operations requires reliable spare parts. BDN has consistently supplied Massey Ferguson steering and engine overhaul kits within record timelines, keeping our downtime at zero."
+                            </div>
+                            <div class="testimonial-client">
+                                <div class="client-info">
+                                    <h4>Johannes Pretorius</h4>
+                                    <p>Operations Manager, Namib Agri Holdings</p>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                    
+                    <!-- Testimonial Navigation -->
+                    <div class="testimonial-controls">
+                        <button class="control-btn hover-target" id="prev-test" aria-label="Previous Testimonial"><i class="fa-solid fa-arrow-left"></i></button>
+                        <button class="control-btn hover-target" id="next-test" aria-label="Next Testimonial"><i class="fa-solid fa-arrow-right"></i></button>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Contact Section -->
+            <section class="section-padding" id="contact">
+                <div class="section-header">
+                    <span class="section-subtitle">Get In Touch</span>
+                    <h2 class="section-title">Contact Us</h2>
+                </div>
+                <div class="contact-grid">
+                    
+                    <!-- Contact Details -->
+                    <div class="contact-info-wrap">
+                        
+                        <!-- Card 1 -->
+                        <div class="contact-info-card glass-card">
+                            <div class="contact-icon"><i class="fa-solid fa-map-location-dot"></i></div>
+                            <div class="contact-details">
+                                <h4>Headquarters</h4>
+                                <p>22 Hegal Street, Windhoek, Namibia</p>
+                            </div>
+                        </div>
+
+                        <!-- Card 2 -->
+                        <div class="contact-info-card glass-card">
+                            <div class="contact-icon"><i class="fa-solid fa-envelope-open-text"></i></div>
+                            <div class="contact-details">
+                                <h4>Email Inquiries</h4>
+                                <p><a href="mailto:bdninvestmentscc@gmail.com" class="hover-target">bdninvestmentscc@gmail.com</a></p>
+                            </div>
+                        </div>
+
+                        <!-- Card 3 -->
+                        <div class="contact-info-card glass-card">
+                            <div class="contact-icon"><i class="fa-solid fa-phone-volume"></i></div>
+                            <div class="contact-details">
+                                <h4>Phone Support</h4>
+                                <p>Office: +264 81 321 5113<br>Direct/WhatsApp: +264 81 321 5113</p>
+                            </div>
+                        </div>
+
+                        <!-- Dark Map Embed -->
+                        <!-- <div class="map-embed-container">
+                            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m13!1m3!1d14745.311311099684!2d17.078111283626786!3d-22.56689895048293!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1c9b83d16858e573%3A0xe54ef8e9cdcd4d49!2sWindhoek%2C%20Namibia!5e0!3m2!1sen!2sza!4v1700000000000!5m2!1sen!2sza" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="BDN Investments location map"></iframe>
+                        </div> -->
+
+                        <!-- Google Map -->
+<!-- Google Map -->
+<div class="map-embed-container">
+    <iframe
+        src="https://maps.google.com/maps?q=22%20Hegel%20Street,%20Windhoek,%20Namibia&z=17&output=embed"
+        width="100%"
+        height="450"
+        style="border:0;"
+        loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade"
+        title="BDN Investments CC - 22 Hegel Street, Windhoek">
+    </iframe>
+</div>
+
+                    </div>
+
+                    <!-- Inquiry Form Card -->
+                    <!-- <div class="contact-form-card glass-card">
+                        <h3>Request a Premium Quote</h3>
+                        <form id="inquiry-form" onsubmit="event.preventDefault(); alert('Thank you! Your luxury inquiry has been received. Our partners will contact you shortly.');">
+                            
+                            <div class="form-group">
+                                <input type="text" class="form-input" id="name" required autocomplete="off">
+                                <label for="name" class="form-label">Full Name</label>
+                            </div>
+
+                            <div class="form-group">
+                                <input type="email" class="form-input" id="email" required autocomplete="off">
+                                <label for="email" class="form-label">Email Address</label>
+                            </div>
+
+                            <div class="form-group">
+                                <input type="text" class="form-input" id="subject" required autocomplete="off">
+                                <label for="subject" class="form-label">Subject of Interest</label>
+                            </div>
+
+                            <div class="form-group">
+                                <textarea class="form-input form-input-textarea" id="message" required autocomplete="off"></textarea>
+                                <label for="message" class="form-label">Message details / Resource specification</label>
+                            </div>
+
+                            <button type="submit" class="btn-premium btn-premium-gold hover-target" style="width: 100%;">Submit Inquiry</button>
+
+                        </form>
+                    </div> -->
+
+                    <div class="contact-form-card glass-card">
+    <h3>Request a Premium Quote</h3>
+
+    <form id="inquiry-form">
+
+        <!-- Web3Forms -->
+        <input type="hidden" name="access_key" value="d22bfc9f-470e-4a50-86a2-7e9ebc637049">
+        <input type="hidden" name="subject" value="New Premium Inquiry - BDN Investments CC">
+        <input type="hidden" name="from_name" value="BDN Investments CC">
+        <input type="hidden" name="replyto" value="email">
+        <input type="checkbox" name="botcheck" style="display:none;">
+
+        <div class="form-group">
+            <input type="text" class="form-input" id="name" name="name" required autocomplete="off">
+            <label for="name" class="form-label">Full Name</label>
+        </div>
+
+        <div class="form-group">
+            <input type="email" class="form-input" id="email" name="email" required autocomplete="off">
+            <label for="email" class="form-label">Email Address</label>
+        </div>
+
+        <div class="form-group">
+            <input type="text" class="form-input" id="subject" name="subject_of_interest" required autocomplete="off">
+            <label for="subject" class="form-label">Subject of Interest</label>
+        </div>
+
+        <div class="form-group">
+            <textarea class="form-input form-input-textarea"
+                id="message"
+                name="message"
+                required
+                autocomplete="off"></textarea>
+            <label for="message" class="form-label">
+                Message details / Resource specification
+            </label>
+        </div>
+
+        <button type="submit" class="btn-premium btn-premium-gold hover-target" style="width:100%;">
+            Submit Inquiry
+        </button>
+
+    </form>
+</div>
+
+                </div>
+            </section>
+
+            <!-- Footer -->
+            <footer class="footer">
+                <div class="footer-grid">
+                    <div class="footer-brand">
+                        <h3>BDN <span>INVESTMENTS</span></h3>
+                        <p>Bridging Namibian resource extraction with global opportunities. Luxury quality, professional logistics, ethical standards.</p>
+                        <div class="footer-socials">
+                            <a href="#" class="social-icon hover-target" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                            <a href="#" class="social-icon hover-target" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                            <a href="#" class="social-icon hover-target" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+                        </div>
+                    </div>
+                    
+                    <div class="footer-links-col">
+                        <h4>Navigations</h4>
+                        <ul>
+                            <li><a href="#" class="hover-target">Home</a></li>
+                            <li><a href="#about" class="hover-target">About Story</a></li>
+                            <li><a href="#business" class="hover-target">Portfolios</a></li>
+                            <li><a href="#products" class="hover-target">Showcase</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="footer-links-col">
+                        <h4>Business Sectors</h4>
+                        <ul>
+                            <li><a href="#business" class="hover-target">Gemstones</a></li>
+                            <li><a href="#business" class="hover-target">Marble Quarry</a></li>
+                            <li><a href="#business" class="hover-target">Tractor Spares</a></li>
+                            <li><a href="#business" class="hover-target">Export Logistics</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="footer-links-col">
+                        <h4>Corporate</h4>
+                        <ul>
+                            <li><a href="#contact" class="hover-target">Press Kit</a></li>
+                            <li><a href="#contact" class="hover-target">Ethics Policy</a></li>
+                            <li><a href="#contact" class="hover-target">Namibia Chamber</a></li>
+                            <li><a href="#contact" class="hover-target">Inquire Now</a></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="footer-bottom">
+                    <p>&copy; 2026 BDN Investments CC. All Rights Reserved. Sourced & Operated in Windhoek, Namibia.</p>
+                    <div class="footer-legal-links">
+                        <a href="#" class="hover-target">Terms of Trade</a>
+                        <a href="#" class="hover-target">Privacy Policy</a>
+                    </div>
+                </div>
+            </footer>
+
+        </div>
+    </div>
+
+    <!-- ==========================================================================
+       FRONT-END UTILITY LIBRARIES (CDN)
+       ========================================================================== -->
+    <!-- GSAP Core & ScrollTrigger -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    
+    <!-- Three.js Core -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    
+    <!-- Lenis Smooth Scroll -->
+    <script src="https://cdn.jsdelivr.net/gh/studio-freight/lenis@1.0.19/bundled/lenis.min.js"></script>
+
+    <!-- Custom Web App Script -->
+    <script src="app.js"></script>
+</body>
+</html>
